@@ -1,0 +1,191 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8dd4639b2134a4238bec413a0804329f, type: 3}
+  m_Name: MainFurnitureCatalog
+  m_EditorClassIdentifier: 
+  catalogName: "\uAC00\uAD6C \uCE74\uD0C8\uB85C\uADF8"
+  catalogVersion: 1.0
+  categories:
+  - categoryName: "\uCE68\uB300"
+    categoryId: beds
+    categoryIcon: {fileID: 0}
+    furnitureList:
+    - displayName: Bed02
+      prefabName: Bed02
+      prefab: {fileID: 6336258090835952240, guid: a0ac3869fb14ad24a9f4ccc00341c1eb, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+    - displayName: Bed12
+      prefabName: Bed12
+      prefab: {fileID: 1782981521260053996, guid: c8f6d9a7c93ae9f4493b8eadbe833783, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+    - displayName: Bed16
+      prefabName: Bed16
+      prefab: {fileID: 706660901021739790, guid: 7207b559af0505f43a07175bedbcd9d5, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+    - displayName: Bed20
+      prefabName: Bed20
+      prefab: {fileID: 4321599801401173435, guid: 3bb334b1ad3381248888db31242e94ae, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+    - displayName: Bed45
+      prefabName: Bed45
+      prefab: {fileID: 1566551383115273109, guid: 34c457d01873fd443943e982f8dd49af, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+  - categoryName: "\uC758\uC790"
+    categoryId: chairs
+    categoryIcon: {fileID: 0}
+    furnitureList:
+    - displayName: Chair06
+      prefabName: Chair06
+      prefab: {fileID: 8576932276974932316, guid: b280fc694025c9443b4674e282529809, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+    - displayName: Chair07
+      prefabName: Chair07
+      prefab: {fileID: 7054371570828374510, guid: 3b57951d3cd682e49b61531565720b28, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+    - displayName: Chair09
+      prefabName: Chair09
+      prefab: {fileID: 6620368033765555784, guid: d48ae8664a0e65b43b8bd77ddca26894, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+    - displayName: Chair32
+      prefabName: Chair32
+      prefab: {fileID: 5621291879186296814, guid: 53ce6d770d23d52418c1b24bfd650d3e, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+    - displayName: Chair35
+      prefabName: Chair35
+      prefab: {fileID: 2882115255007294612, guid: fece71a7eef3a0b408e17c52646f6665, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+  - categoryName: "\uC637\uC7A5"
+    categoryId: closets
+    categoryIcon: {fileID: 0}
+    furnitureList:
+    - displayName: Closet01
+      prefabName: Closet01
+      prefab: {fileID: 1318769432016453220, guid: ecab5946fc82ea5459c10139ebfc248f, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+    - displayName: Closet05
+      prefabName: Closet05
+      prefab: {fileID: 4886126842326845734, guid: dae4f95199df17640afb09c1cc6e3b07, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+    - displayName: Closet09
+      prefabName: Closet09
+      prefab: {fileID: 6282917835466719152, guid: 9aa97823d9d5e06428e0a3a58d4ccab0, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+    - displayName: Closet10
+      prefabName: Closet10
+      prefab: {fileID: 9071723942425351422, guid: 6326c7cd4bdca7a48afd08435f428978, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+  - categoryName: "\uC11C\uB78D\uC7A5"
+    categoryId: drawers
+    categoryIcon: {fileID: 0}
+    furnitureList:
+    - displayName: Drawer01
+      prefabName: Drawer01
+      prefab: {fileID: 3938706445630382354, guid: 7afefb2c8e945be4c8ad48b9fd5865a7, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+    - displayName: Drawer19
+      prefabName: Drawer19
+      prefab: {fileID: 5753521069034689835, guid: 29aff85e718820946990b6e43f6ab61f, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+    - displayName: Drawer20
+      prefabName: Drawer20
+      prefab: {fileID: 2693478642751823537, guid: 799d681e05c15be41a39bf6efdc26b88, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+  - categoryName: "\uC18C\uD30C"
+    categoryId: sofas
+    categoryIcon: {fileID: 0}
+    furnitureList:
+    - displayName: Sofa03
+      prefabName: Sofa03
+      prefab: {fileID: 2366304432929067163, guid: 7e8fe2dc995805846973e5c953634d39, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+    - displayName: Sofa06
+      prefabName: Sofa06
+      prefab: {fileID: 657898187620674566, guid: b083872f0f956214bb281c886ac3e6f2, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+    - displayName: Sofa08
+      prefabName: Sofa08
+      prefab: {fileID: 3189598773880711506, guid: 73b8db2019487674a8d9d014cbaaae90, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+  - categoryName: "\uD14C\uC774\uBE14"
+    categoryId: tables
+    categoryIcon: {fileID: 0}
+    furnitureList:
+    - displayName: Table04
+      prefabName: Table04
+      prefab: {fileID: 4206688872304595527, guid: 5fdb154aa8066704e975e978a7e951da, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+    - displayName: Table22
+      prefabName: Table22
+      prefab: {fileID: 3615493461061984202, guid: 88f4306ff81db6441b3469c9720eb218, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+    - displayName: Table28
+      prefabName: Table28
+      prefab: {fileID: 4105884829248834338, guid: c297642c55dc92c47abafc5d9e1d793f, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+    - displayName: Table43
+      prefabName: Table43
+      prefab: {fileID: 5706711572767387638, guid: d42f7afbade538c46a9fefe6d134f5d1, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
+    - displayName: Table44
+      prefabName: Table44
+      prefab: {fileID: 1088502196913574134, guid: 3cf6a094c1321824b94d2315f31593eb, type: 3}
+      thumbnail: {fileID: 0}
+      defaultScale: {x: 1, y: 1, z: 1}
+      description: 
